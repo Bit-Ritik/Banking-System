@@ -1,0 +1,111 @@
+.App {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.MuiContainer-root {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.MuiCard-root {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.MuiButton-contained {
+  text-transform: none;
+  font-weight: 500;
+}
+
+.MuiButton-outlined {
+  text-transform: none;
+  font-weight: 500;
+}
+
+.MuiChip-root {
+  margin: 4px;
+}
+
+.MuiAlert-root {
+  border-radius: 4px;
+}
+
+/* Responsive styles */
+@media (max-width: 600px) {
+  .MuiToolbar-root {
+    padding: 8px 16px;
+  }
+
+  .MuiButton-root {
+    font-size: 0.875rem;
+  }
+
+  .MuiTypography-h4 {
+    font-size: 1.75rem;
+  }
+
+  .MuiCard-root {
+    margin-bottom: 16px;
+  }
+}
+
+/* Animation styles */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.MuiCard-root {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Table styles */
+.MuiTable-root {
+  background-color: white;
+}
+
+.MuiTableHead-root {
+  background-color: #f5f5f5;
+}
+
+.MuiTableRow-root:hover {
+  background-color: #fafafa;
+}
+
+/* Form styles */
+.MuiTextField-root {
+  margin-bottom: 16px;
+}
+
+.MuiFormControlLabel-root {
+  margin-bottom: 12px;
+}
+
+/* Loading state */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+/* Error state */
+.error-message {
+  color: #d32f2f;
+  font-size: 0.875rem;
+  margin-top: 8px;
+}
+
+/* Success state */
+.success-message {
+  color: #388e3c;
+  font-size: 0.875rem;
+  margin-top: 8px;
+}
